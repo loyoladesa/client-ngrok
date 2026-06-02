@@ -1,0 +1,3 @@
+log: medir_itup1203 - 02/Jun/2026-00:08:02 - http://service-5:5215/hls/video_20_180p.m3u8
+log: video assistido em - 02/Jun/2026-00:08:46 - https://qoernp.ngrok.app/dash/manifest.mpd
+log: video assistido em - 02/Jun/2026-00:10:31 - https://qoernp.ngrok.app/dash/manifest.mpd

@@ -1,6 +1,4 @@
 # Autor : Sidney Loyola de Sá
-# Projeto Desenvolvido para Analisar QoE a partir de dados de QoS
-# Utilizando Grafos de Causalidade
 # Versão 1.0
 
 
@@ -18,7 +16,7 @@ from datetime import date
 
 erro_escrita = "Erro na Escrita: "
 cabecalho = "start,end,video,start_time,duration,size,bitrate,frames,width,heigth,rtt_min, rtt_avg, rtt_max, pacotes_transmitidos, pacotes_recebidos, pacotes_perdidos, ttl,qoe_value,hop_1,hop_2,hop_3,hop_4,hop_5,hop_6,hop_7,hop_8,hop_9,hop_10,hop_11,hop_12,hop_13,hop_14,hop_15"
-diretorio_log = "/home/log.log"
+diretorio_log = "log.log"
 falha_assistir = "Falha ao Assistir Video"
 ocorrencia_excecao = "Ocorreu uma exceção - assistir video "
 
@@ -72,14 +70,14 @@ def assistirVideo(diretorio, nome_video,url_video):
     raise Exception(falha_assistir)
 
 arquivo = "registro_logs.txt"
-mensagem = "log: medir_itup1203 - " + f"{datetime.datetime.now():%d/%b/%Y-%H:%M:%S} - "
+mensagem = "log: video assistido em - " + f"{datetime.datetime.now():%d/%b/%Y-%H:%M:%S} - "
 
 
 nome_arquivo = "arquivo.csv"
 texto = "Primeira Linha"
-diretorio = "/home/"
+diretorio = ""
 
-url_video = "http://service-5:5215/hls/video_20_180p.m3u8"
+url_video = "https://qoernp.ngrok.app/dash/manifest.mpd"
 nome_video = "video_1.mp4"
 
 
